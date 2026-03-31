@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My - Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <i class="fas fa-code"></i> MyCode
+      </div>
+      <ul class="nav-menu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li>
+          <button class="theme-toggle" id="themeToggle">
+            <i class="fas fa-moon"></i>
+          </button>
+        </li>
+        <li>
+          <div class="profile-dropdown" id="profileDropdown">
+            <button class="profile-btn" id="profileBtn">
+              <i class="fas fa-user-circle"></i>
+            </button>
+            <div class="dropdown-menu" id="dropdownMenu">
+              <div class="dropdown-header" id="dropdownHeader">
+                <div class="avatar-placeholder">
+                  <i class="fas fa-user"></i>
+                </div>
+                <div>
+                  <p class="username">abcd</p>
+                  <p class="email">abcd@example.com</p>
+                </div>
+              </div>
+              <div class="dropdown-divider"></div>
+              <a href="#profile" class="dropdown-item">
+                <i class="fas fa-user"></i> My Profile
+              </a>
+              <a href="#settings" class="dropdown-item">
+                <i class="fas fa-cog"></i> Settings
+              </a>
+              <a href="#logout" class="dropdown-item" id="logoutBtn">
+                <i class="fas fa-sign-out-alt"></i> Logout
+              </a>
+            </div>
+          </div>
+        </li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="avatar-placeholder">
+        <i class="fas fa-user-graduate"></i>
+      </div>
+      <h1 class="hero-title">
+        Hi, I'm <span class="highlight">KrishnaHarry</span>
+      </h1>
+      <p class="hero-subtitle">IT Student · Linux Enthusiast · Begineers-Developer</p>
+      <p class="hero-description">
+        Passionate about coding, Linux, and building amazing web applications
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary">
+          <i class="fas fa-arrow-right"></i> View My Work
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <i class="fas fa-envelope"></i> Get In Touch
+        </a>
+      </div>
+      <div class="social-links">
+        <a href="https://github.com/KrishnaHarry208" target="_blank" class="social-icon" title="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://linkedin.com" target="_blank" class="social-icon" title="LinkedIn">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="https://twitter.com" target="_blank" class="social-icon" title="Twitter">
+          <i class="fab fa-twitter"></i>
+        </a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll Down</span>
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text fade-in">
+          <h3>Who Am I?</h3>
+          <p>
+            I'm a first-year IT student (Firstyearstudent) passionate about learning and building things with code.
+            I love Linux and use it daily — experimenting with different desktop environments and window managers.
+          </p>
+          <p>
+            I'm comfortable working across multiple Linux distributions and tools. While I primarily use Linux, I also work with Windows when needed. I'm always eager to learn new technologies
+            and contribute to open-source projects.
+          </p>
+
+          <!-- Operating Systems -->
+          <h3 style="margin-top: 1.5rem;">Operating Systems</h3>
+          <div class="skills-category">
+            <div class="skill-category-header">
+              <i class="fas fa-server"></i> Linux Distributions
+            </div>
+            <div class="skills">
+              <span class="skill-tag os-tag">
+                <i class="fab fa-linux"></i> Debian
+              </span>
+              <span class="skill-tag os-tag">
+                <i class="fab fa-linux"></i> Arch
+              </span>
+              <span class="skill-tag os-tag">
+                <i class="fab fa-linux"></i> Ubuntu
+              </span>
+            </div>
+          </div>
+
+          <!-- Desktop Environments -->
+          <div class="skills-category">
+            <div class="skill-category-header">
+              <i class="fas fa-desktop"></i> Desktop Environments
+            </div>
+            <div class="skills">
+              <span class="skill-tag de-tag">
+                <i class="fas fa-window-maximize"></i> GNOME
+              </span>
+              <span class="skill-tag de-tag">
+                <i class="fas fa-window-maximize"></i> XFCE
+              </span>
+            </div>
+          </div>
+
+          <!-- Tiling Window Managers -->
+          <div class="skills-category">
+            <div class="skill-category-header">
+              <i class="fas fa-th"></i> Tiling Window Managers
+            </div>
+            <div class="skills">
+              <span class="skill-tag wm-tag">
+                <i class="fas fa-th"></i> i3wm
+              </span>
+              <span class="skill-tag wm-tag">
+                <i class="fas fa-th"></i> Sway
+              </span>
+              <span class="skill-tag wm-tag">
+                <i class="fas fa-th"></i> Hyprland
+              </span>
+            </div>
+          </div>
+
+          <!-- Programming Languages -->
+          <div class="skills-category">
+            <div class="skill-category-header">
+              <i class="fas fa-code"></i> Programming Languages
+            </div>
+            <div class="skills">
+              <span class="skill-tag lang-tag">HTML</span>
+              <span class="skill-tag lang-tag">CSS</span>
+              <span class="skill-tag lang-tag">JavaScript</span>
+              <span class="skill-tag lang-tag">Python</span>
+              <span class="skill-tag lang-tag">Bash</span>
+            </div>
+          </div>
+
+          <!-- Tools & Technologies -->
+          <div class="skills-category">
+            <div class="skill-category-header">
+              <i class="fas fa-tools"></i> Tools & Technologies
+            </div>
+            <div class="skills">
+              <span class="skill-tag tool-tag">Git</span>
+              <span class="skill-tag tool-tag">GitHub</span>
+              <span class="skill-tag tool-tag">VS Code</span>
+              <span class="skill-tag tool-tag">Terminal</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-stats fade-in">
+          <div class="stat-card">
+            <h3>1st</h3>
+            <p>Year IT Student</p>
+          </div>
+          <div class="stat-card">
+            <h3>3</h3>
+            <p>Linux Distros</p>
+          </div>
+          <div class="stat-card">
+            <h3>3</h3>
+            <p>Window Managers</p>
+          </div>
+          <div class="stat-card">
+            <h3>2</h3>
+            <p>Desktop Envs</p>
+          </div>
+          <div class="stat-card">
+            <h3>10+</h3>
+            <p>Projects</p>
+          </div>
+          <div class="stat-card">
+            <h3>100%</h3>
+            <p>Passion</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <h2 class="section-title">My Projects</h2>
+      <div class="projects-grid">
+
+        <div class="project-card fade-in">
+          <div class="project-img">🛒</div>
+          <div class="project-info">
+            <h3>E-Commerce App</h3>
+            <p>A full-stack shopping platform with cart, auth, and payment integration.</p>
+            <div class="project-tags">
+              <span class="project-tag">React</span>
+              <span class="project-tag">Node.js</span>
+              <span class="project-tag">MongoDB</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/KrishnaHarry208" target="_blank">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+              <a href="#" target="_blank">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card fade-in">
+          <div class="project-img">📊</div>
+          <div class="project-info">
+            <h3>Dashboard UI</h3>
+            <p>An analytics dashboard with real-time charts and dark/light mode.</p>
+            <div class="project-tags">
+              <span class="project-tag">Vue.js</span>
+              <span class="project-tag">Chart.js</span>
+              <span class="project-tag">Tailwind</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/KrishnaHarry208" target="_blank">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+              <a href="#" target="_blank">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card fade-in">
+          <div class="project-img">🤖</div>
+          <div class="project-info">
+            <h3>AI Chat App</h3>
+            <p>A conversational AI app powered by OpenAI API with history support.</p>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">FastAPI</span>
+              <span class="project-tag">OpenAI</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/KrishnaHarry208" target="_blank">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+              <a href="#" target="_blank">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card fade-in">
+          <div class="project-img">🎨</div>
+          <div class="project-info">
+            <h3>Portfolio Website</h3>
+            <p>A responsive portfolio showcasing my projects and skills with animations.</p>
+            <div class="project-tags">
+              <span class="project-tag">HTML</span>
+              <span class="project-tag">CSS</span>
+              <span class="project-tag">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/KrishnaHarry208" target="_blank">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+              <a href="#" target="_blank">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card fade-in">
+          <div class="project-img">🔧</div>
+          <div class="project-info">
+            <h3>System Utils</h3>
+            <p>Linux system utilities and scripts for automation and productivity.</p>
+            <div class="project-tags">
+              <span class="project-tag">Bash</span>
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Linux</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/KrishnaHarry208" target="_blank">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+              <a href="#" target="_blank">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card fade-in">
+          <div class="project-img">📱</div>
+          <div class="project-info">
+            <h3>Mobile App</h3>
+            <p>A cross-platform mobile application built with modern frameworks.</p>
+            <div class="project-tags">
+              <span class="project-tag">React Native</span>
+              <span class="project-tag">Firebase</span>
+              <span class="project-tag">Redux</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/KrishnaHarry208" target="_blank">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+              <a href="#" target="_blank">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="github-button">
+        <a href="https://github.com/KrishnaHarry208" target="_blank" class="btn btn-primary">
+          <i class="fab fa-github"></i> View More on GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="contact-content">
+        <div class="contact-info fade-in">
+          <h3>Let's Connect</h3>
+          <p>Have a project in mind or just want to say hi? I'd love to hear from you!</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h4>Email</h4>
+                <p>firstyearstudent@example.com</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h4>Location</h4>
+                <p>Your City, Country</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <h4>Phone</h4>
+                <p>+1 (555) 123-4567</p>
+              </div>
+            </div>
+          </div>
+          <div class="social-links-contact">
+            <a href="https://github.com/KrishnaHarry208" target="_blank" class="social-icon-large" title="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" class="social-icon-large" title="LinkedIn">
+              <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://twitter.com" target="_blank" class="social-icon-large" title="Twitter">
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a href="https://instagram.com" target="_blank" class="social-icon-large" title="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form fade-in">
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" placeholder="Your Name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="Your Email" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" placeholder="Subject" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" placeholder="Your Message" rows="6" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>KrishnaHarry</h3>
+          <p>IT Student | Linux Enthusiast | Developer</p>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Follow Me</h4>
+          <div class="footer-social">
+            <a href="https://github.com/KrishnaHarry208" target="_blank">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank">
+              <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://twitter.com" target="_blank">
+              <i class="fab fa-twitter"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; MyCode - My first portfolio Website by Me.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
